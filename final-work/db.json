@@ -1,0 +1,14 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "category": "PC",
+      "name": "Lenovo Y50-70",
+      "quantity": 5,
+      "price": 25000,
+      "photo": "https://content.rozetka.com.ua/goods/images/big/144249716.jpg",
+      "description": "Powerful laptop for work and study"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
